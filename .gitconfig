@@ -1,3 +1,8 @@
 [user]
-	name = Alaa56x
-	email = alaa.abod0123@gmail.com
+	name = njlat447-design
+	email = njlat447@gmail.com
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
